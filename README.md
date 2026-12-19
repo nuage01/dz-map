@@ -1,4 +1,2 @@
 # map
-population in algeria
-
-updateed
+Population in algeria
